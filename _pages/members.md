@@ -198,7 +198,16 @@ Editorial Broad Member for:<br/>
     </p>
 </div>
 
-
+<div class="block">
+    <img src="/images/linhuaying.jpg"/>
+    <p>
+        <b>Dr. Huaying Lin</b><br/>
+        Postdoc (2026-now)
+        <br/><br/>
+        Huaying obtained a PhD from Shanghai Jiao Tong University. Huaying’s research focuses on integrating deep-sea experimental simulations, microbial ecology, and high-resolution mass spectrometry to investigate microbial-mediated organic carbon transformations in the deep ocean. The objective of this research is to gain a deeper understanding of how deep-sea environmental conditions, particularly hydrostatic pressure, regulate microbial carbon metabolism and the fate and persistence of marine dissolved organic matter, as well as their implications for long-term oceanic carbon storage and the global carbon cycle.
+        <br/><br/>
+    </p>
+</div>
 
 
 
