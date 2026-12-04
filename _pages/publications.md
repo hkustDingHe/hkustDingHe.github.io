@@ -10,6 +10,36 @@ author_profile: true
 ### Published research articles (* corresponding author):
 ### 2026
 
+(201) Zhang, W., Zhang, Z., Chen, D., **He, D.**\*, Xu, J.\* (2026). Regulation of bacterial community diversity in estuaries and nearshore waters on the degradation of terrestrial dissolved organic matter. Journal of Geophysical Research: Biogeosciences, 131, e2026JG010111.
+[(Link)](https://doi.org/10.1029/2026JG010111)
+<div align="center"><img src="/images/publication_img/201.jpg" width="600"></div>
+
+(200) Chen, X., Cai, R.\*, Xin, Y., Chen, H., Zheng, Q., **He, D.**, Chen, Q., Shi, Q., Tian, J., Jiao, N.\* (2026). Microbial reprocessing of archived organic carbon in hadopelagic sediments. Science China Earth Sciences, 69, 4516–4529.\
+[(Link)](https://doi.org/10.1007/s11430-025-1994-5)
+<div align="center"><img src="/images/publication_img/200.jpg" width="600"></div>
+
+(199) Xing, J., Vähätalo, A.V., Wang, Q., **He, D.**, Zhang, Y., Xu, H., Wang, J., Sun, X., Feng, Q., Xiao, Y.\* (2026). Molecular descriptors and formula-level signatures associated with dissolved organic matter chemodiversity across freshwater trophic gradients. ACS ES&T Water, 6, 7696–7707.
+[(Link)](https://doi.org/10.1021/acsestwater.6c01102)
+<div align="center"><img src="/images/publication_img/199.jpg" width="600"></div>
+
+(198) Zhou, J., He, H., Chen, H., Zhang, J., Lu, Z., Gan, S., Qin, G., Zhang, L., Huang, X., Saintilan, N., **He, D.**, Jia, Y., Li, Y.X., Li, Y.W., Li, H., Wang, F.\* (2026). Unravelling saltmarsh organic carbon sources: biomarker-isotopic integration for credible blue carbon accounting. CATENA, 272, 110344.
+[(Link)](https://doi.org/10.1016/j.catena.2026.110344)
+<div align="center"><img src="/images/publication_img/198.jpg" width="600"></div>
+
+(197) Wu, L., Song, Z.\*, Van Zwieten, L., Wu, H., Yang, X., Guo, L., Chen, J., Chen, X., Hartley, I.P., Xia, S., Wang, Y., Xu, S., **He, D.**, Liu, C.-Q., Wang, H. (2026). Depth-independent soil organic carbon persistence across climate gradients in coastal wetlands. Environmental Science & Technology, 60, 30624–30635.
+[(Link)](https://doi.org/10.1021/acs.est.6c08028)
+<div align="center"><img src="/images/publication_img/197.jpg" width="600"></div>
+
+(196) Chen, H.\*, Chen, Z.L., **He, D.**, Bao, H.Y., Kao, S.J.\* (2027). Chemically recalcitrant DOM accumulation and distinct microbial assembly under hydrological regulation in a managed coastal wetland. Water Research, 309(Pt A), 127137.\
+[(Link)](https://doi.org/10.1016/j.watres.2026.127137)
+<div align="center"><img src="/images/publication_img/196.jpg" width="600"></div>
+
+(195) Zhao, C., Liu, Y., Sachs, J.P., Cai, R., Yi, Y., Zhang, Z., Zhao, Y., Liu, T., **He, D.**\* (2026). Biogeochemistry-informed graph learning predicts photoreactivity of dissolved organic matter in estuaries. Marine Chemistry, 279, 104691.
+[(Link)](https://doi.org/10.1016/j.marchem.2026.104691)
+<div align="center"><img src="/images/publication_img/195.jpg" width="600"></div>
+
+
+
 (194) Ryu, Y., Yan, Z., Yi, Y., Sachs, J.P., Chen, Z.L., Li, S.L., Xu, S., **He, D.**\* (2027). Radiocarbon and molecular constraints on the sources and fates of dissolved organic matter in the Bohai Sea. Water Research, 308, 127020.
 [(Link)](https://doi.org/10.1016/j.watres.2026.127020)
 <div align="center"><img src="/images/publication_img/194.jpg" width="600"></div>
